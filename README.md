@@ -1,6 +1,6 @@
 <p align="center">
   <a href="https://jaisharma.growtechify.com/">
-    <img src="./images/github-profile-banner.webp" width="1164" alt="Hi, I’m Jai Sharma, a full-stack developer from India. My toolkit includes Tailwind CSS, JavaScript, Express, AngularJS, Shopify, WordPress, Next.js, React, TypeScript, Node.js, PostgreSQL, and MongoDB." />
+    <img src="https://github.com/user-attachments/assets/3071d496-b748-4f29-a8c6-45380517a1fa" width="1164" alt="Hi, I’m Jai Sharma, a full-stack developer from India. My toolkit includes Tailwind CSS, JavaScript, Express, AngularJS, Shopify, WordPress, Next.js, React, TypeScript, Node.js, PostgreSQL, and MongoDB." />
   </a>
 </p>
 
